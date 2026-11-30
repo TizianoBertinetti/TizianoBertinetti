@@ -169,8 +169,11 @@ def nota():
 <rect x="10" y="30" width="{w - 20}" height="{h - 40}" fill="#FFFFFF"/>
 {pixeles(l1, x1, 44, s, NEGRO)}
 {pixeles(l2, x2, 80, s, NEGRO)}
+<clipPath id="hoja"><rect x="10" y="30" width="{w - 20}" height="{h - 40}"/></clipPath>
+<g clip-path="url(#hoja)">
 <rect class="t1" x="{x1 - 2}" y="42" width="{ancho(l1, s) + 4}" height="26" fill="#FFFFFF"/>
-<rect class="t2" x="{x2 - 2}" y="78" width="{ancho(l2, s) + 4}" height="26" fill="#FFFFFF"/>'''
+<rect class="t2" x="{x2 - 2}" y="78" width="{ancho(l2, s) + 4}" height="26" fill="#FFFFFF"/>
+</g>'''
     paso = 6 * s
     total = t1 + t2 + 4
     estilo = f'''.t1{{animation:e1 {total:.2f}s steps(1) infinite}}
