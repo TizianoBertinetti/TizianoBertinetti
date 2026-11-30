@@ -15,28 +15,19 @@ I start from a spec, split the work into small tasks, review every change and ba
 
 ## 📂 My programs
 
-<table>
-<tr>
-<td><a href="https://github.com/TizianoBertinetti/streamer-hub"><img src="images/streamer-hub.svg" width="100%" alt="Streamer Hub" /></a></td>
-<td><a href="https://github.com/TizianoBertinetti/streamer-hub/tree/master/relay"><img src="images/relay.svg" width="100%" alt="Kick relay" /></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/TizianoBertinetti/castly"><img src="images/castly.svg" width="100%" alt="Castly" /></a></td>
-<td><a href="https://github.com/TizianoBertinetti/mic-relay"><img src="images/mic-relay.svg" width="100%" alt="Mic Relay" /></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/TizianoBertinetti/modshelf"><img src="images/modshelf.svg" width="100%" alt="Modshelf" /></a></td>
-<td valign="middle">
+<p align="center">
+<a href="https://github.com/TizianoBertinetti/streamer-hub"><img src="images/streamer-hub.svg" width="49%" alt="Streamer Hub" /></a>
+<a href="https://github.com/TizianoBertinetti/streamer-hub/tree/master/relay"><img src="images/relay.svg" width="49%" alt="Kick relay" /></a>
+<a href="https://github.com/TizianoBertinetti/castly"><img src="images/castly.svg" width="49%" alt="Castly" /></a>
+<a href="https://github.com/TizianoBertinetti/mic-relay"><img src="images/mic-relay.svg" width="49%" alt="Mic Relay" /></a>
+<a href="https://github.com/TizianoBertinetti/modshelf"><img src="images/modshelf.svg" width="49%" alt="Modshelf" /></a>
+</p>
 
-**Streamer Hub** — a desktop suite for streamers, rewritten from Python + Node into a single Rust executable.<br />
-**Kick relay** — built spec-first with an AI agent: [how it was built](https://github.com/TizianoBertinetti/streamer-hub/blob/master/relay/docs/como-se-construyo.md).<br />
-**Castly** — a browser that casts web video to your TV over DLNA and Chromecast.<br />
-**Mic Relay** — your phone as mic, webcam and speaker, over an encrypted protocol.<br />
-**Modshelf** — reads and writes The Sims 4 package format.
-
-</td>
-</tr>
-</table>
+- **[Streamer Hub](https://github.com/TizianoBertinetti/streamer-hub)** — a desktop suite for streamers, rewritten from Python + Node into a single Rust executable.
+- **[Kick relay](https://github.com/TizianoBertinetti/streamer-hub/tree/master/relay)** — built spec-first with an AI agent: [how it was built](https://github.com/TizianoBertinetti/streamer-hub/blob/master/relay/docs/como-se-construyo.md).
+- **[Castly](https://github.com/TizianoBertinetti/castly)** — a browser that casts web video to your TV over DLNA and Chromecast.
+- **[Mic Relay](https://github.com/TizianoBertinetti/mic-relay)** — your phone as mic, webcam and speaker, over an encrypted protocol.
+- **[Modshelf](https://github.com/TizianoBertinetti/modshelf)** — reads and writes The Sims 4 package format.
 
 ## 🤖 How I work with AI
 
