@@ -29,13 +29,6 @@ I start from a spec, split the work into small tasks, review every change and ba
 - **[Mic Relay](https://github.com/TizianoBertinetti/mic-relay)** — your phone as mic, webcam and speaker, over an encrypted protocol.
 - **[Modshelf](https://github.com/TizianoBertinetti/modshelf)** — reads and writes The Sims 4 package format.
 
-## 🤖 How I work with AI
-
-- **Spec first.** Before any code, a document says what gets built, what doesn't, and when it's done.
-- **Small, reviewed tasks.** The agent proposes; I set the scope, test with real data and approve every commit.
-- **Tests and CI** are the bar for accepting generated code, in every project.
-- **Security by design:** secrets out of the code, third-party keys encrypted, everything from outside validated.
-
 ## 🧰 Stack
 
 Kotlin · Rust · TypeScript · Python · JavaScript/Node — Android · Jetpack Compose · Tauri · Next.js ·
