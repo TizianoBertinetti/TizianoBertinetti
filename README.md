@@ -1,28 +1,72 @@
-### Hola, soy Tiziano 👋
+<div align="center">
 
-Desarrollador de Santa Fe, Argentina. Trabajo con agentes de IA (Claude Code, Gemini) como parte central de cómo
-programo: parto de una especificación, divido el trabajo en tareas chicas, reviso cada cambio y lo sostengo con tests
-y CI.
+<img src="images/welcome.svg" width="100%" alt="Welcome to Tiziano's homepage" />
 
-## Proyectos
+<br /><br />
 
-| | Qué es | Stack |
-|---|---|---|
-| **[Streamer Hub](https://github.com/TizianoBertinetti/streamer-hub)** | Suite de escritorio para streamers: chat unificado de Kick, Twitch, YouTube y TikTok, overlays para OBS, texto a voz, clips automáticos y personajes con IA. Reescrita de Python + Node a un solo ejecutable en Rust. | Rust · Tokio · CreamUI |
-| **[Relay oficial de Kick](https://github.com/TizianoBertinetti/streamer-hub/tree/master/relay)** | El puente entre la API oficial de Kick y Streamer Hub, con un panel web e historial de streams resumido con IA. Hecho con especificaciones primero y un agente: [cómo se construyó](https://github.com/TizianoBertinetti/streamer-hub/blob/master/relay/docs/como-se-construyo.md). | TypeScript · Cloudflare Workers · Next.js · Claude API |
-| **[Castly](https://github.com/TizianoBertinetti/castly)** | Navegador para Android que detecta el video de una página y lo manda al Smart TV por DLNA, sin Chromecast. Servidor, descubrimiento y remux de HLS a MPEG-TS propios. | Kotlin · Jetpack Compose |
-| **[Mic Relay](https://github.com/TizianoBertinetti/mic-relay)** | El celular como micrófono, webcam y parlante de la PC, con un protocolo propio cifrado y video H.264 por hardware hasta 4K. | Kotlin · Rust |
-| **[Modshelf](https://github.com/TizianoBertinetti/modshelf)** | Organizador de mods de Los Sims 4: lee y escribe el formato binario de los paquetes, combina archivos y resuelve conflictos, con deshacer verificado. | Rust · Tauri |
+<img src="images/hello.svg" width="85%" alt="Hi! I'm Tiziano. I build apps with AI agents." />
 
-## Cómo trabajo con IA
+</div>
 
-- **Especificación primero.** Antes del código, un documento con qué se hace, qué no y cuándo está terminado.
-- **Tareas chicas y revisadas.** El agente propone; yo decido el alcance, pruebo con datos reales y apruebo cada commit.
-- **Tests y CI como condición** para aceptar código generado, en todos los proyectos.
-- **Seguridad desde el diseño:** secretos fuera del código, cifrado de claves de terceros y validación de todo lo que
-  llega de afuera.
+<br />
 
-## Stack
+I'm a developer from Santa Fe, Argentina. AI agents (Claude Code, Gemini) are at the center of how I work:
+I start from a spec, split the work into small tasks, review every change and back it with tests and CI.
 
-Kotlin · Rust · TypeScript · Python · JavaScript/Node — Android · Jetpack Compose · Tauri · Next.js · Cloudflare
-Workers — TCP/UDP · WebSockets · DLNA/UPnP — GitHub Actions
+## 📂 My programs
+
+<table>
+<tr>
+<td><a href="https://github.com/TizianoBertinetti/streamer-hub"><img src="images/streamer-hub.svg" width="100%" alt="Streamer Hub" /></a></td>
+<td><a href="https://github.com/TizianoBertinetti/streamer-hub/tree/master/relay"><img src="images/relay.svg" width="100%" alt="Kick relay" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/TizianoBertinetti/castly"><img src="images/castly.svg" width="100%" alt="Castly" /></a></td>
+<td><a href="https://github.com/TizianoBertinetti/mic-relay"><img src="images/mic-relay.svg" width="100%" alt="Mic Relay" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/TizianoBertinetti/modshelf"><img src="images/modshelf.svg" width="100%" alt="Modshelf" /></a></td>
+<td valign="middle">
+
+**Streamer Hub** — a desktop suite for streamers, rewritten from Python + Node into a single Rust executable.<br />
+**Kick relay** — built spec-first with an AI agent: [how it was built](https://github.com/TizianoBertinetti/streamer-hub/blob/master/relay/docs/como-se-construyo.md).<br />
+**Castly** — a browser that casts web video to your TV over DLNA and Chromecast.<br />
+**Mic Relay** — your phone as mic, webcam and speaker, over an encrypted protocol.<br />
+**Modshelf** — reads and writes The Sims 4 package format.
+
+</td>
+</tr>
+</table>
+
+## 🤖 How I work with AI
+
+- **Spec first.** Before any code, a document says what gets built, what doesn't, and when it's done.
+- **Small, reviewed tasks.** The agent proposes; I set the scope, test with real data and approve every commit.
+- **Tests and CI** are the bar for accepting generated code, in every project.
+- **Security by design:** secrets out of the code, third-party keys encrypted, everything from outside validated.
+
+## 🧰 Stack
+
+Kotlin · Rust · TypeScript · Python · JavaScript/Node — Android · Jetpack Compose · Tauri · Next.js ·
+Cloudflare Workers — TCP/UDP · WebSockets · DLNA/UPnP — GitHub Actions
+
+<br />
+
+<div align="center">
+
+<img src="images/construction.svg" width="85%" alt="My website is under construction" />
+
+<br /><br />
+
+<img src="images/btn-claude.svg" alt="Built with Claude Code" />
+<img src="images/btn-rust.svg" alt="Rust powered" />
+<img src="images/btn-kotlin.svg" alt="Kotlin inside" />
+<img src="images/btn-ts.svg" alt="TypeScript strict mode" />
+<img src="images/btn-argentina.svg" alt="Made in Argentina" />
+<img src="images/btn-800.svg" alt="Best viewed at 800x600" />
+
+<br /><br />
+
+<img src="images/marquee.svg" width="100%" alt="Thanks for visiting! Come back soon" />
+
+</div>
